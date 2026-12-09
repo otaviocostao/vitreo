@@ -1,6 +1,6 @@
 [submodule "frontend"]
 	path = frontend
 	url = https://github.com/otaviocostao/vitreo-frontend.git
-[submodule "vitreo-backend"]
-	path = vitreo-backend
+[submodule "backend"]
+	path = backend
 	url = https://github.com/otaviocostao/vitreo-nest.git
